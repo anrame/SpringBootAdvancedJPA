@@ -1,0 +1,3 @@
+#!/bin/sh
+# Maven Wrapper – delegates to local Maven installation
+exec mvn "$@"
